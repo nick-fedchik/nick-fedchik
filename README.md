@@ -159,6 +159,15 @@ flowchart LR
 
 ---
 
+### 🔧 Recent Hardware & Embedded Systems Work
+
+* **[Zephyr RTOS on PYNQ-Z1](https://github.com/nick-fedchik/Zephyr-RTOS-PYNC-Z1)** — Brought up Zephyr 4.5.0 on the Zynq-7000 board with native board support, dual-core SMP, Linux/Zephyr AMP over OpenAMP/RPMsg, and drivers for FPGA configuration, XADC, watchdog, QSPI, and DMA. Includes reproducible patches and hardware-tested results.
+* **[Yocto Linux for PYNQ-Z1](https://github.com/nick-fedchik/Yocto-Linux-PYNQ-Z1)** — Built a reproducible Yocto-based distribution with Mainline PREEMPT_RT, OpenXC7 FPGA profiles, RSA-verified boot, and A/B updates; cold-booted and tested on two PYNQ-Z1 boards.
+* **[Amateur Radio & FPGA/GPU SDR DIY](https://github.com/nick-fedchik/amateur-radio-diy)** — Engineering and learning materials spanning radio circuits, SDR, DSP, KiCad schematics, and a PYNQ-Z1 + Jetson AGX Orin SDR design. The repository’s 13 schematics pass KiCad ERC without errors or warnings.
+* **[CaDA autonomous rover](https://github.com/nick-fedchik/cada-car)** — In-progress retrofit of a toy-car chassis, with a portable C11 control core, Kotlin Android controller, desktop operator console, simulation, and a PYNQ-Z1 hardware-in-the-loop test setup. Physical integration is still in development.
+
+---
+
 ### 💬 Let's Connect
 
 * **Topics to discuss**: Deterministic rule engines, Knowledge Graphs, Semantic Parsing, Go systems architecture, Military Cybernetics, Evidence-governed engineering.
