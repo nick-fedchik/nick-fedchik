@@ -1,15 +1,20 @@
 <h1 align="center">Hi, I'm Mykola Fedchyk 👋</h1>
 
 <p align="center">
-  <b>Computer systems (software/hardware) Engineer & Systems Architect</b> — Specializing in deterministic reasoning, expert systems, and verifiable engineering pipelines.
+  <b>Computer Systems (Software/Hardware) Engineer & Systems Architect</b> — Deterministic reasoning systems, embedded Linux/RTOS, FPGA (Zynq-7000), field-bus hardware debugging, and verifiable engineering pipelines.
 </p>
 
 <p align="center">
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-1.24+-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/></a>
+  <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C%2FC%2B%2B20-Systems%20%26%20HIL-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C/C++20"/></a>
+  <a href="https://zephyrproject.org/"><img src="https://img.shields.io/badge/Zephyr-RTOS%20%26%20AMP-7829CE?style=flat-square&logo=zephyr&logoColor=white" alt="Zephyr RTOS"/></a>
+  <a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-Kernel%20%26%20Yocto%20RT-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux & Yocto"/></a>
+  <a href="https://www.amd.com/en/products/adaptive-socs-and-fpgas/soc/zynq-7000.html"><img src="https://img.shields.io/badge/FPGA-Zynq--7000%20%2F%20Verilog-B71C1C?style=flat-square" alt="FPGA Zynq-7000"/></a>
+  <a href="https://www.kicad.org/"><img src="https://img.shields.io/badge/KiCad-Schematics%20%26%20SDR-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad"/></a>
   <a href="https://github.com/Z3Prover/z3"><img src="https://img.shields.io/badge/SMT-Z3%20Formal%20Verification-2E7D32?style=flat-square" alt="Z3 SMT"/></a>
-  <a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-Kernel%20%26%20Systems-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-pgvector%20%26%20Graphs-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
   <a href="https://github.com/nick-fedchik/articles"><img src="https://img.shields.io/badge/Books-Expert%20Systems%20%26%20Cybernetics-7952B3?style=flat-square&logo=gitbook&logoColor=white" alt="Books & Monographs"/></a>
-  <a href="https://dou.ua/users/nikolajfedchik/articles/"><img src="https://img.shields.io/badge/DOU-Articles%20(UA)-E41B23?style=flat-square" alt="DOU Articles"/></a>
+  <a href="https://dou.ua/users/nikolajfedchik/articles/"><img src="https://img.shields.io/badge/DOU-20%20Articles%20(UA)-E41B23?style=flat-square" alt="DOU Articles"/></a>
   <a href="https://docker.com"><img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/></a>
   <a href="https://about.gitlab.com/"><img src="https://img.shields.io/badge/GitLab-DevOps%20%26%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"/></a>
   <a href="https://www.linkedin.com/in/nickfedchik/"><img src="https://img.shields.io/badge/LinkedIn-nickfedchik-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -19,13 +24,27 @@
 
 ### 🧠 Engineering Philosophy & Focus
 
-I design and build **deterministic, evidence-backed reasoning systems** in Go — systems engineered for mission-critical R&D, compliance, and engineering domains where stochastic drift and hallucinations are unacceptable.
+I design and build **deterministic, evidence-backed software and hardware-coupled systems** — from formal reasoning engines in Go to real-time Linux/Zephyr firmware, FPGA bring-up, and hardware-in-the-loop measurement tools.
 
 * **Determinism over Stochastic Guessing**: Replacing naive dense retrieval (RAG) and loose generative loops with semantic compilation, formal ontologies, and verified inference rules.
 * **Byte-Exact Evidence Grounding**: Reasoning outputs grounded in immutable source bytes with auditable execution traces, two-column PDF geometric reconstruction, and morphological role verification.
 * **Three-Plane Formal SMT Verification**: Proving rule consistency (`unsat-core`), resolving composite boolean exceptions, and verifying multi-cycle hardware pipelines via industrial SMT solvers (Microsoft Z3 over `QF_LRA`, `QF_UF`, and `QF_BV`).
 * **Fail-Closed Refusals**: Explicit, typed refusals when evidence is insufficient or contradictory, adhering strictly to the closed-world assumption ($`\mathrm{ZHR} = 1.00`$).
-* **Production Go Engineering**: Clean package architecture, zero-copy `mmap` binary containers, high concurrency, strict dependency budgeting, and predictable latency.
+* **Production Go & Systems C/C++20**: Clean package architecture, zero-copy `mmap` binary containers, high concurrency, strict dependency budgeting, and predictable latency; Python is reserved for research, prototyping, data analysis, and auxiliary tooling scripts.
+* **Hardware, RTOS & FPGA Practice**: Board bring-up on Xilinx Zynq-7000 (PYNQ-Z1) with Zephyr RTOS (SMP and Linux/Zephyr AMP over OpenAMP/RPMsg), reproducible Yocto Linux with PREEMPT_RT and OpenXC7 FPGA flows, high-speed Ethernet/HDMI links, low-level bus debugging (CAN, SPI, I2C, LIN, UART), and KiCad RF/SDR schematics.
+
+---
+
+### 🧰 Core Technologies & Practice
+
+| Domain | Technologies & Practice |
+| :--- | :--- |
+| **Systems & Backend** | Go (1.24+), C (C11/kernel watchdogs), C++20, Qt 6, Linux internals, PostgreSQL (`pgvector`, `ltree`, recursive queries) |
+| **Embedded, RTOS & Linux** | Zephyr RTOS (4.5+, out-of-tree ports, SMP, AMP), OpenAMP / RPMsg, Yocto Linux, Mainline `PREEMPT_RT`, RSA verified boot, A/B updates, RP2040 |
+| **FPGA & Hardware** | Xilinx Zynq-7000 (XC7Z020 / PYNQ-Z1), Verilog, OpenXC7, DMA, QSPI, XADC, Gigabit Ethernet & HDMI inter-board links, KiCad, SDR / DSP |
+| **Buses, Debug & HIL** | CAN, SPI, I2C, LIN, UART, logic analyzer capture & MCP-integrated CLI/CI workflows (LogicTracer) |
+| **Formal Methods & AI** | Microsoft Z3 SMT (`QF_LRA`, `QF_UF`, `QF_BV`), ASPIC+ argumentation, Popperian falsification, neuro-symbolic pipelines, local LLM/Ollama orchestration |
+| **Research & Tooling** | Python (research, simulation, verification scripts, data analysis), Docker, GitLab CI, `gltk` |
 
 ---
 
@@ -91,7 +110,26 @@ flowchart LR
 
 ### 📝 Статті на [DOU.ua](https://dou.ua/users/nikolajfedchik/articles/)
 
-Цикл із 15 інженерних статей та прикладних досліджень, опублікованих у технічному розділі [DOU.ua](https://dou.ua/users/nikolajfedchik/articles/), присвячених архітектурі доказових експертних систем, управлінню знаннями та практичному ШІ в R&D:
+Загалом **20 інженерних статей** та прикладних досліджень, опублікованих у технічному розділі [DOU.ua](https://dou.ua/users/nikolajfedchik/articles/).
+
+#### Вбудовані системи, FPGA, Zephyr RTOS та комп’ютерна архітектура (5 статей)
+
+1. **[Промислові та автомобільні шини CAN, SPI, I2C, LIN та UART: від фізики сигналів до інженерних експериментів на Zephyr](https://dou.ua/forums/topic/63835/)**  
+   Що відбувається на лініях CAN, SPI, I2C, LIN та UART за межами документації: фізика сигналів, типові апаратні збої й практичні експерименти на Zephyr RTOS, FPGA та логічному аналізаторі LogicTracer.
+
+2. **[Від 5 МБ/с до 6 Гбіт/с між двома PYNQ-Z1 на чистому Zephyr RTOS](https://dou.ua/forums/topic/63759/)**  
+   Розгін Ethernet на PYNQ-Z1 під Zephyr майже до 1 Гбіт/с і випробування HDMI для двоспрямованої передачі даних між двома платами до 5,97 Гбіт/с сумарно в піку. Розбір вузьких місць Ethernet та виявлених помилок передачі через HDMI.
+
+3. **[Linux і Zephyr на одному кристалі Zynq-7000](https://dou.ua/forums/topic/63729/)**  
+   Запуск двох операційних систем на одній платі Digilent PYNQ-Z1 (Linux на першому ядрі, Zephyr на другому), збірка образу Linux розміром 3,37 МБ та перевірка відновлення після критичного збою ядра.
+
+4. **[Машина Кузьміна простими словами: що буде, якщо комірка пам’яті сама реагує на події](https://dou.ua/forums/topic/63796/)**  
+   Розбір архітектури Машини Кузьміна, приклади коду мовою KPOL та аналіз задач, у яких апаратна реалізація може мати перевагу над класичним CPU.
+
+5. **[Zephyr RTOS на FPGA-платі PYNQ-Z1](https://dou.ua/forums/topic/63691/)**  
+   Запуск Zephyr на PYNQ-Z1 без встановлення Vivado: діагностика UART0, out-of-tree порт плати, TFTP netboot, виправлення помилки в GICv1/v2 та експериментальний 2-ядерний SMP.
+
+#### Цикл «Експертні системи для R&D» (15 статей)
 
 1. **[Експертні системи для R&D: від корпоративного хаосу до керованих знань](https://dou.ua/forums/topic/59793/)**  
    У зрілих інженерних компаніях знання часто розпорошені між кодом, Jira, Wiki та головами експертів. Через це гальмує онбординг, а старі помилки повторюються. Аналіз того, як сучасні експертні системи для R&D зшивають цей хаос у єдину пам’ять організації і чому це значно більше за звичайний чат-бот.
@@ -170,7 +208,7 @@ flowchart LR
 
 ### 💬 Let's Connect
 
-* **Topics to discuss**: Deterministic rule engines, Knowledge Graphs, Semantic Parsing, Go systems architecture, Military Cybernetics, Evidence-governed engineering.
+* **Topics to discuss**: Deterministic rule engines, Knowledge Graphs, Go systems architecture, Embedded Linux/Yocto, Zephyr RTOS, FPGA (Zynq-7000), field buses (CAN/SPI/I2C/LIN/UART), SDR/RF, HIL testing, and Military Cybernetics.
 * **LinkedIn**: [linkedin.com/in/nickfedchik](https://www.linkedin.com/in/nickfedchik/)
 * **DOU**: [dou.ua/users/nikolajfedchik](https://dou.ua/users/nikolajfedchik/articles/)
 * **GitHub**: [@nick-fedchik](https://github.com/nick-fedchik)
